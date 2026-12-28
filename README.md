@@ -7,6 +7,9 @@
 
 # ♿ ENGELSİZ UFUK: Engelsiz Yaşam Teknolojileri Rehberi
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![TEKNOFEST 2025](https://img.shields.io/badge/TEKNOFEST-2025-blue.svg?style=for-the-badge)
 ![Category](https://img.shields.io/badge/Kategori-Engelsiz_Yaşam-green.svg?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Elite_Architect-gold.svg?style=for-the-badge)
